@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Image Tag</title>
+
+<style>
+body{
+    margin:0;
+    padding:20px;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#74ebd5,#9face6);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    width:450px;
+    animation:fadeIn 1s ease;
+}
+
+p{
+    font-size:18px;
+    color:#333;
+}
+
+h2{
+    color:#ff5722;
+    margin-bottom:20px;
+}
+
+img{
+    width:300px;
+    height:200px;
+    border-radius:15px;
+    border:4px solid #009688;
+    box-shadow:0 8px 18px rgba(0,0,0,0.2);
+    transition:0.4s;
+}
+
+img:hover{
+    transform:scale(1.05);
+}
+
+mark{
+    background:yellow;
+    padding:3px 6px;
+    border-radius:5px;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<p><b>Name:</b> Srushti Kore</p>
+<p><b>Roll No:</b> 95</p>
+
+<h2>Image Tag</h2>
+
+<img 
+src="pikachu.webp"
+alt="This is my image"
+title="Pikachu Pokemon"
+width="300"
+height="200"
+>
+
+<p>This is image of <mark>Pokemon</mark> Cartoon</p>
+
+</div>
+
+</body>
+</html>

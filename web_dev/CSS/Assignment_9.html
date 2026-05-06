@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Registration</title>
+ 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+    <style>
+        body{
+            margin:0;
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background: linear-gradient(  skyblue, pink);
+            font-family: Arial, sans-serif;
+        }
+
+        .box{
+            height: 650px;
+            width: 420px;
+            padding: 30px;
+            border-radius: 15px;
+            background: white;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        h3{
+            text-align:center;
+            color:#0d6efd;
+            margin-bottom:20px;
+            font-weight:bold;
+        }
+
+        label{
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        input, textarea{
+            border-radius: 10px !important;
+            transition: 0.3s;
+        }
+
+        input:focus, textarea:focus{
+            border-color: #0d6efd !important;
+            box-shadow: 0 0 8px rgba(13,110,253,0.5);
+        }
+
+        textarea{
+            width:100%;
+            height:80px;
+            padding:10px;
+            border:1px solid #ccc;
+        }
+
+        .btn-custom{
+            width:100%;
+            margin-top:15px;
+            border-radius: 25px;
+            font-weight: bold;
+            background: linear-gradient(to right, #007bff, #00c6ff);
+            border:none;
+            transition: 0.4s;
+        }
+
+        .btn-custom:hover{
+            transform: scale(1.05);
+            background: linear-gradient(to right, #ff416c, #ff4b2b);
+        }
+  
+    </style>
+</head>
+<body>
+  
+<div class="box">
+    <p><b>Name:</b> Srushti Kore </p> 
+ <p><b>Roll No.:</b> 95</p>
+    <h3>Employee Registration</h3>
+
+    <form>
+        <label>Employee Name:</label>
+        <input type="text" name="name" placeholder="Enter name" class="form-control">
+ 
+        <label>Date of Birth:</label>
+        <input type="date" name="db" class="form-control">
+
+        <label>Contact No.:</label>
+        <input type="number" name="cno" placeholder="Enter contact" class="form-control">
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter email" class="form-control">
+
+        <label>Address:</label>
+        <textarea name="address" placeholder="Enter address"></textarea>
+
+        <input type="submit" value="Register" class="btn btn-custom">
+    </form>
+</div>
+
+</body>
+</html>

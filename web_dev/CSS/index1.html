@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Assignments</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#89f7fe,#66a6ff);
+}
+ 
+.container{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    width:90%;
+    max-width:800px;
+    animation:fadeIn 1s ease;
+}
+ 
+h1{
+    color:#00796b;
+    margin-bottom:30px;
+    font-size:32px;
+}
+ 
+.button-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.btn{
+    text-decoration:none;
+    color:white;
+    padding:12px 20px;
+    border-radius:8px;
+    font-size:16px;
+    background:linear-gradient(to right,#26a69a,#66bb6a);
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    background:linear-gradient(to right,#66bb6a,#26a69a);
+}
+ 
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Srushti CSS Assignments</h1>
+
+    <div class="button-container">
+        <a href="Assignment_1.html" class="btn">Assignment 01</a>
+        <a href="Assignment_2.html" class="btn">Assignment 02</a>
+        <a href="Assignment_3.html" class="btn">Assignment 03</a>
+        <a href="Assignment_4.html" class="btn">Assignment 04</a>
+        <a href="Assignment_5.html" class="btn">Assignment 05</a>
+        <a href="Assignment_6.html" class="btn">Assignment 06</a>
+        <a href="Assignment_7.html" class="btn">Assignment 07</a>
+        <a href="Assignment_8.html" class="btn">Assignment 08</a>
+        <a href="Assignment_9.html" class="btn">Assignment 09</a>
+        <a href="Assignment_10.html" class="btn">Assignment 10</a>
+    </div>
+</div>
+
+</body>
+</html>

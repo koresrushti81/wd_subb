@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Srushti Assignment</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to right,#ff9a9e,#fad0c4);
+}
+ 
+.container{
+    text-align:center;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    animation:slideUp 1s ease;
+}
+ 
+h1{
+    color:#ff4b2b;
+    margin-bottom:30px;
+    font-size:32px;
+}
+ 
+.button-container{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.btn{
+    text-decoration:none;
+    color:white;
+    background:#ff4b2b;
+    padding:15px 25px;
+    border-radius:10px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#ff6f61;
+    transform:scale(1.1);
+}
+ 
+@keyframes slideUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Srushti Web Development Assignments</h1>
+
+    <div class="button-container">
+        <a href="HTML/index2.html" class="btn">HTML</a>
+        <a href="CSS/index1.html" class="btn">CSS</a>
+        <a href="XML/index3.html" class="btn">XML</a>
+    </div>
+</div>
+
+</body>
+</html>
